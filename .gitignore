@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+chat_history.json
 
 # C extensions
 *.so
